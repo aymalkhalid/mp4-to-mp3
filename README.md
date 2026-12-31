@@ -41,7 +41,7 @@ A simple GUI application to convert MP4 video or WAV audio files to high-quality
    ```bash
    python build_exe.py
    ```
-3. The executable will be created in the `dist` folder. Publish it on the Releases page rather than committing it, because GitHub blocks files over 100 MB
+3. The executable will be created in the `dist` folder. Publish it on the Releases page together with `THIRD_PARTY_NOTICES.txt`, rather than committing it
 
 ## How to Use
 
@@ -71,6 +71,8 @@ mp4tomp3/
 ├── build_exe.bat          # Runs build_exe.py with a double-click
 ├── icon.ico               # App icon
 ├── version_info.txt       # Version details for the executable
+├── LICENSE                # MIT License for this project
+├── THIRD_PARTY_NOTICES.txt # Licenses of the software inside the .exe
 └── README.md              # This file
 ```
 
@@ -99,7 +101,9 @@ The executable created by PyInstaller is self-contained and can be run on Window
 
 ## License
 
-This project is open source and available under the MIT License.
+The source code of this project is open source under the [MIT License](LICENSE).
+
+The `.exe` also contains other open-source software under its own licenses, including [FFmpeg](https://ffmpeg.org) under the GNU GPL v3. See [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt) for the full list, the license texts and links to the source code.
 
 ---
 
