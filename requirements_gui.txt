@@ -1,2 +1,4 @@
-moviepy>=1.0.3
-pyinstaller>=5.0.0
+moviepy>=2.0.0
+imageio>=2.34.0
+imageio-ffmpeg>=0.5.1
+pyinstaller>=6.0.0

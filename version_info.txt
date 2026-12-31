@@ -1,0 +1,18 @@
+# Version details shown in the .exe file's Properties window (used by build_exe.py)
+VSVersionInfo(
+    ffi=FixedFileInfo(filevers=(1, 1, 0, 0), prodvers=(1, 1, 0, 0)),
+    kids=[
+        StringFileInfo([
+            StringTable("040904B0", [
+                StringStruct("CompanyName", "Aymal Khalid Khan"),
+                StringStruct("FileDescription", "MP4/WAV to MP3 Converter"),
+                StringStruct("FileVersion", "1.1.0"),
+                StringStruct("InternalName", "MP4_to_MP3_Converter"),
+                StringStruct("OriginalFilename", "MP4_to_MP3_Converter.exe"),
+                StringStruct("ProductName", "MP4/WAV to MP3 Converter"),
+                StringStruct("ProductVersion", "1.1.0"),
+            ])
+        ]),
+        VarFileInfo([VarStruct("Translation", [1033, 1200])]),
+    ],
+)
